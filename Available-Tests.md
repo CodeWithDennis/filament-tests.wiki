@@ -1,4 +1,7 @@
 # Page
+
+# [Page Name](wiki/Page)
+
 ## Auth
 ### Registration
 - [x] it can render the registration page
