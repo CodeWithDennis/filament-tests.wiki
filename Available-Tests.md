@@ -11,6 +11,7 @@ it('can render the create page', function () {
     ->assertSuccessful();
 })->group('resource', 'page', 'create');
 ```
+> 💡This test will only be generated if a `Create` page is registered.
 
 # [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence) ✔️
 
