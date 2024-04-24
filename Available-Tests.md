@@ -15,19 +15,22 @@
 ### Logout
 - [ ] it can log out
 
-## Resource
+# Resource
 
-  - Page
-      - Create
-          - Form
-              - Field
-                  - [X] [has a disabled field on create form](https://filamentphp.com/docs/3.x/forms/testing#disabled-fields)
-                  - [x] [it has a field on create form](https://filamentphp.com/docs/3.x/forms/testing#fields)
-                  - [x] [it has a hidden field on create form](https://filamentphp.com/docs/3.x/forms/testing#hidden-fields)
-                  - [ ] [it can validate input on create form](https://filamentphp.com/docs/3.x/forms/testing#validation)
-              - [x] [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence)
-              - [ ] it can validate create form input
-          - [x] [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render)
+## Page
+
+### Create
+- [x] [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render)
+#### Form
+- [x] [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence)
+- [ ] it can validate create form input
+
+##### Field
+- [X] [has a disabled field on create form](https://filamentphp.com/docs/3.x/forms/testing#disabled-fields)
+- [x] [it has a field on create form](https://filamentphp.com/docs/3.x/forms/testing#fields)
+- [x] [it has a hidden field on create form](https://filamentphp.com/docs/3.x/forms/testing#hidden-fields)
+- [ ] [it can validate input on create form](https://filamentphp.com/docs/3.x/forms/testing#validation)
+          
       - Custom
         - [ ] it can render the custom page
         - Action
