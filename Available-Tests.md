@@ -7,8 +7,8 @@
 # [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render) ✔️
 ```php
 it('can render the create page', function () {
-livewire(CreateBlog::class)
-->assertSuccessful();
+  livewire(CreateBlog::class)
+    ->assertSuccessful();
 })->group('resource', 'page', 'create');
 ```
 
