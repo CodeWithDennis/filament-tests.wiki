@@ -5,13 +5,23 @@
 # it can render the login page ✔️
 
 # [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render) ✔️
+> 💡This test will only be generated if a `Create` page is registered.
+
+**Generated test**
 ```php
 it('can render the create page', function () {
   livewire(CreateBlog::class)
     ->assertSuccessful();
 })->group('resource', 'page', 'create');
 ```
-> 💡This test will only be generated if a `Create` page is registered.
+
+**Test Stub**
+```php
+it({{ DESCRIPTION }}, function () {
+    livewire({{ RESOURCE_CREATE_CLASS }})
+        ->assertSuccessful();
+}){{ RESOLVED_GROUP_METHOD }};
+```
 
 # [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence) ✔️
 
