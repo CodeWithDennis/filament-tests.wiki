@@ -27,13 +27,13 @@
   - #### Form
     - [x] [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence)
     - [ ] it can validate create form input
-
-##### Field
-- [X] [has a disabled field on create form](https://filamentphp.com/docs/3.x/forms/testing#disabled-fields)
-- [x] [it has a field on create form](https://filamentphp.com/docs/3.x/forms/testing#fields)
-- [x] [it has a hidden field on create form](https://filamentphp.com/docs/3.x/forms/testing#hidden-fields)
-- [ ] [it can validate input on create form](https://filamentphp.com/docs/3.x/forms/testing#validation)
-          
+      - ##### Field
+        - [X] [has a disabled field on create form](https://filamentphp.com/docs/3.x/forms/testing#disabled-fields)
+        - [x] [it has a field on create form](https://filamentphp.com/docs/3.x/forms/testing#fields)
+        - [x] [it has a hidden field on create form](https://filamentphp.com/docs/3.x/forms/testing#hidden-fields)
+        - [ ] [it can validate input on create form](https://filamentphp.com/docs/3.x/forms/testing#validation)
+        
+  
       - Custom
         - [ ] it can render the custom page
         - Action
