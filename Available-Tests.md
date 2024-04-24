@@ -1,5 +1,3 @@
-### Available Tests
-
 - Page
   - Auth
     - Registration
