@@ -22,6 +22,13 @@ it({{ DESCRIPTION }}, function () {
         ->assertSuccessful();
 }){{ RESOLVED_GROUP_METHOD }};
 ```
+**Variables**
+
+| Variable| Description |
+| --- | --- |
+| `DESCRIPTION ` | The name of the test |
+| `RESOURCE_CREATE_CLASS` | The resource class |
+| `RESOLVED_GROUP_METHOD ` | The resolved group names |
 
 # [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence) ✔️
 
