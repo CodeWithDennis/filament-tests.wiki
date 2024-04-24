@@ -1,4 +1,5 @@
-- Page
+## Page
+
   - Auth
     - Registration
         - [x] it can render the registration page
@@ -11,7 +12,9 @@
         - [ ] it can log in
     - Logout
       - [ ] it can log out
-- Resource
+
+## Resource
+
   - Page
       - Create
           - Form
