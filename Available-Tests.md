@@ -7,7 +7,7 @@
 # [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render) ✔️
 > 💡This test will only be generated if a `Create` page is registered.
 
-**Generated test**
+**Generated**
 ```php
 it('can render the create page', function () {
   livewire(CreateBlog::class)
@@ -15,7 +15,7 @@ it('can render the create page', function () {
 })->group('resource', 'page', 'create');
 ```
 
-**Test Stub**
+**Stub**
 ```php
 it({{ DESCRIPTION }}, function () {
     livewire({{ RESOURCE_CREATE_CLASS }})
