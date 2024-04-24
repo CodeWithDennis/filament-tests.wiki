@@ -1,7 +1,5 @@
 # Page
 
-# [Page Name](wiki/Page)
-
 ## Auth
 ### Registration
 - [x] it can render the registration page
@@ -18,15 +16,17 @@
 ### Logout
 - [ ] it can log out
 
+***
+
 # Resource
 
 ## Page
 
-### Create
-- [x] [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render)
-#### Form
-- [x] [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence)
-- [ ] it can validate create form input
+- ### Create
+  - [x] [it can render the create page](https://filamentphp.com/docs/3.x/panels/testing#routing--render)
+  - #### Form
+    - [x] [it has create form](https://filamentphp.com/docs/3.x/forms/testing#form-existence)
+    - [ ] it can validate create form input
 
 ##### Field
 - [X] [has a disabled field on create form](https://filamentphp.com/docs/3.x/forms/testing#disabled-fields)
