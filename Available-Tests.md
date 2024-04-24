@@ -1,4 +1,4 @@
-# Implemented
+#### Implemented
 ##### it can render the registration page ☑
 ##### it can render the password reset page ☑
 ##### it can render the login page ☑
@@ -47,7 +47,7 @@
 ##### [it can reset table filters](https://filamentphp.com/docs/3.x/tables/testing#resetting-filters) ☑
 ##### [it can render the view page](https://filamentphp.com/docs/3.x/tables/testing#render) ☑
 
-# Todo
+#### Todo
 ##### it can register ☐
 ##### it can reset the password ☐
 ##### it can log in ☐
