@@ -1,4 +1,5 @@
 # Unavailable Tests
+> ⚠️ These tests are not available in the current version of the package
 
 - it can register
 - it can reset the password
